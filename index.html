@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қанат Алтынбек | Портфолио</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-grad: linear-gradient(135deg, #00C6FF 0%, #0072FF 100%);
+            --apple-bg: #f5f5f7;
+            --card-bg: rgba(255, 255, 255, 0.8);
+            --text-dark: #1d1d1f;
+            --text-gray: #86868b;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--apple-bg);
+            color: var(--text-dark);
+            margin: 0;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            background: var(--primary-grad);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 10px 30px rgba(0, 114, 255, 0.2);
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            padding: 0 20px;
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.05);
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        h1 { font-size: 2.5rem; margin-bottom: 10px; font-weight: 700; }
+        h2 { font-size: 1.8rem; margin-bottom: 25px; border-bottom: 2px solid #eee; padding-bottom: 10px; display: flex; align-items: center; gap: 15px; }
+        h2 i { color: #0072FF; }
+
+        .biography p { font-size: 1.1rem; color: #424245; }
+
+        .grid-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px;
+            background: white;
+            border-radius: 15px;
+            transition: transform 0.2s;
+            border: 1px solid #efefef;
+        }
+
+        .item:hover {
+            transform: scale(1.01);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .item-info { display: flex; align-items: center; gap: 15px; }
+        .item-icon { font-size: 1.5rem; color: #0072FF; width: 30px; text-align: center; }
+
+        .btn-pdf {
+            background: #f2f2f7;
+            color: #0072FF;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .btn-pdf:hover { background: #0072FF; color: white; }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .contact-btn {
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            transition: opacity 0.2s;
+        }
+
+        .ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .wa { background: #25D366; }
+        .fb { background: #1877F2; }
+        .contact-btn:hover { opacity: 0.8; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #e1f5fe;
+            color: #01579b;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            margin-top: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .container { margin-top: 20px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="Altynbek_K.png" alt="Қанат Алтынбек" class="profile-img">
+    <h1>Қанат Мұратбекұлы АЛТЫНБЕК</h1>
+    <p>Жазушы, ғалым, публицист, фарабитанушы</p>
+</header>
+
+<div class="container">
+    
+    <section class="section-card">
+        <h2><i class="fa-solid fa-user-graduate"></i> Тұлға туралы</h2>
+        <div class="biography">
+            <p>Қазақстан Жазушылар одағының мүшесі, Әл-Фараби атындағы ҚазҰУ түлегі. ҚР Ұлттық кітапханасының Ғалым хатшысы. ТҮРКСОЙ әдеби сыйлығының және ҚР Президентінің Алғыс хатының иегері.</p>
+        </div>
+        <div class="contact-links">
+            <a href="https://www.instagram.com/kanat_altynbek_academic/" target="_blank" class="contact-btn ig"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://wa.me/77475453767" target="_blank" class="contact-btn wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://www.facebook.com/k.anat.altynbek" target="_blank" class="contact-btn fb"><i class="fab fa-facebook"></i> Facebook</a>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <h2><i class="fa-solid fa-book"></i> Жеке кітаптар</h2>
+        <div class="grid-list">
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <div>
+                        <strong>Апамның алақаны</strong> (2023)
+                        <br><span class="tag">Әңгімелер мен өлеңдер</span>
+                    </div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <div>
+                        <strong>Көктем нәрлі болмаса...</strong> (2024)
+                        <br><span class="tag">Очерктер мен эсселер</span>
+                    </div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <div>
+                        <strong>Хазірет пен құзірет</strong> (2025)
+                        <br><span class="tag">Роман</span>
+                    </div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <h2><i class="fa-solid fa-microscope"></i> Ғылыми монографиялар</h2>
+        <div class="grid-list">
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-scroll"></i></div>
+                    <div>
+                        <strong>Түрік өркениетіндегі әл-Фараби феномені</strong> (2023)
+                        <br><small>Қосавтор: Профессор Ж. Алтаев</small>
+                    </div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-scroll"></i></div>
+                    <div>
+                        <strong>Жиһангер ғұлама</strong> (2025)
+                        <br><small>Зерттеу еңбегі</small>
+                    </div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-scroll"></i></div>
+                    <div>
+                        <strong>Ғасырлар құпиясындағы Отырар кітапханасы</strong> (2026)
+                        <br><small>Зерттеу кітабы</small>
+                    </div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <h2><i class="fa-regular fa-newspaper"></i> Мақалалар мен Публицистика</h2>
+        <div class="grid-list">
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <div>Отырар кітапханасының аңызы мен ақиқаты</div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <div>Еліміздегі ең көне қолжазбалар (Егемен Қазақстан)</div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <div>Әл-Ғазали әлеміндегі даналық дарағы</div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <div>Тарихи трактатымен Мәшһүр ибн Халдун</div>
+                </div>
+                <a href="#" class="btn-pdf"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 20px; color: var(--text-gray);">Барлығы 100-ден астам ғылыми мақалалар</p>
+    </section>
+
+    <section class="section-card">
+        <h2><i class="fa-solid fa-layer-group"></i> «Фарабитану» 20 томдық</h2>
+        <p>Әбу Насыр әл-Фарабидің туғанына 1155 жыл толуына орай жарық көрген көптомдықтың құрастырушысы және редакторы.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 5px;">
+            <span class="tag">1-том</span> <span class="tag">2-том</span> <span class="tag">3-том</span> 
+            <span class="tag">...</span> <span class="tag">20-том</span>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Қанат Алтынбек. Барлық құқықтар қорғалған.</p>
+    <p><strong>Дизайн, портфолионы жасаған Нұрлыхан Қасымханұлы</strong></p>
+</footer>
+
+</body>
+</html>
